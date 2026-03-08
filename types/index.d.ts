@@ -97,3 +97,23 @@ interface InterviewFormProps {
 interface TechIconProps {
   techStack: string[];
 }
+
+interface CreateInterviewRequest {
+  role: string;
+  level: "beginner" | "intermediate" | "expert";
+  type: "technical" | "behavioral" | "mixed";
+  techstack: string[];
+  amount: number;
+  userId: string;
+}
+
+interface CreateInterviewResponse {
+  success: boolean;
+  message: string;
+  interviewId?: string;
+  interview?: Interview;
+}
+
+interface InterviewDetailProps {
+  interview: Interview;
+}

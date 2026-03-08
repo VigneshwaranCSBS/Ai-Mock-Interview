@@ -30,9 +30,14 @@ async function Home() {
             Practice real interview questions & get instant feedback
           </p>
 
-          <Button asChild className="btn-primary max-sm:w-full">
-            <Link href="/interview">Start an Interview</Link>
-          </Button>
+          <div className="flex flex-col gap-3 max-sm:w-full">
+            <Button asChild className="btn-primary max-sm:w-full">
+              <Link href="/create-interview">Create New Interview</Link>
+            </Button>
+            <Button asChild variant="outline" className="max-sm:w-full">
+              <Link href="/interview">Browse Interviews</Link>
+            </Button>
+          </div>
         </div>
 
         <Image

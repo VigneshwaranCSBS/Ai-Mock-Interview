@@ -7,6 +7,7 @@ function initFirebaseAdmin() {
   const apps = getApps();
 
   if (!apps.length) {
+    console.log(process.env.FIREBASE_PRIVATE_KEY?.slice(0, 50));
     initializeApp({
       credential: cert({
         projectId: process.env.FIREBASE_PROJECT_ID,
